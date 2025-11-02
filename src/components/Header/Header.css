@@ -1,0 +1,22 @@
+.header{
+    display: flex;
+    width: 400px;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.heard{
+    color: aqua;
+    cursor: help;
+}
+
+.avatar{
+    font-size: 20px;
+    cursor:grabbing;
+}
+
+.basket{
+    color: aqua;
+    cursor: not-allowed ;
+}
